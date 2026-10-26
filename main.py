@@ -42,7 +42,3 @@ def gleitKommazahl(number):
     gleitKommazahlHexa = bc.to_hexadecimal(gleitKommazahl)
 
     return [gleitKommazahl, gleitKommazahlHexa]
-
-
-# number = tryCatchFloat("Please enter a number to be converted into 32 bit single precision IEEE 754 binary floating point representation: ")
-# print(f"The floating point representation of {number} is: {gleitKommazahl(number)[0]} | in Hexadecimal: {gleitKommazahl(number)[1]}")
